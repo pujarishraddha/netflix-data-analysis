@@ -23,7 +23,7 @@ The project involves analyzing Netflix content using data cleaning, preprocessin
 - **NumPy:** Numerical operations.
 - **Matplotlib & Seaborn:** Data visualization.
 - **MySQL:** Database management and SQL queries.
-- **Power BI:** Dashboard visualization (if used).
+- **Power BI:** Dashboard visualization (if used)
 
 ## 📂 Dataset Description
 
@@ -108,7 +108,7 @@ Netflix-Data-Analysis/
 
 ## 👩‍💻 Author
 
-**Shraddha Pujari**
+Shraddha Pujari
 
 Aspiring Data Analyst | Python | SQL | Data Visualization
 
